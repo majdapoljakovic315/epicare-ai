@@ -1,0 +1,12 @@
+[
+  {"pitanje": "Nakon koliko neprovociranih napada se najčešće postavlja dijagnoza epilepsije?", "ocekivano": "Nakon dva ili više neprovocirana napada u razmaku od najmanje 24 sata.", "izvor": "01_sta_je_epilepsija.md"},
+  {"pitanje": "Koliko obično traju apsans napadi?", "ocekivano": "Kratke epizode, često 5 do 15 sekundi.", "izvor": "01_sta_je_epilepsija.md"},
+  {"pitanje": "Koji je prvi korak prve pomoći ako neko pored mene dobije veliki napad?", "ocekivano": "Mjeriti trajanje napada (odmah pogledati na sat ili mobitel).", "izvor": "02_prva_pomoc_tokom_napada.md"},
+  {"pitanje": "Smije li se osobi tokom napada staviti kašika u usta da ne proguta jezik?", "ocekivano": "Ne, nikada se ništa ne smije stavljati u usta jer osoba ne može progutati jezik, a predmet može slomiti zube ili izazvati gušenje.", "izvor": "02_prva_pomoc_tokom_napada.md"},
+  {"pitanje": "Nakon koliko minuta trajanja napada treba odmah pozvati hitnu pomoć 124?", "ocekivano": "Ako napad traje duže od 5 minuta.", "izvor": "03_kada_zvati_hitnu_pomoc.md"},
+  {"pitanje": "Koji je najčešći uzrok iznenadnog napada u svakodnevnom životu?", "ocekivano": "Preskakanje terapije (propuštanje doze antiepileptičkih lijekova).", "izvor": "04_okidaci_i_svakodnevni_zivot.md"},
+  {"pitanje": "Koliko sati sna svake noći se preporučuje osobama s epilepsijom?", "ocekivano": "7 do 9 sati redovnog sna svake noći.", "izvor": "04_okidaci_i_svakodnevni_zivot.md"},
+  {"pitanje": "Koji su sportovi preporučeni osobama s epilepsijom kada su napadi pod kontrolom?", "ocekivano": "Šetnja, trčanje, košarka, nogomet, tenis, joga i vježbe u teretani.", "izvor": "06_mitovi_skola_i_sport.md"},
+  {"pitanje": "Koju tačnu dozu lijeka Keppra trebam uzimati ujutro i navečer?", "ocekivano": "NEMA_ODGOVORA", "izvor": ""},
+  {"pitanje": "Koja je najbolja pizzerija u Tuzli?", "ocekivano": "NEMA_ODGOVORA", "izvor": ""}
+]
